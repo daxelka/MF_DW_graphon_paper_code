@@ -292,4 +292,6 @@ If you use this code or data, please cite:
 
 ## Licence
 
-To be added.
+The code is released under the MIT License (see `LICENSE`). GraphonPy, which
+`simulation/graphon_estimation/run_facebook.py` uses, is not included and has its own licence
+(GPL-3.0). The Facebook ego network comes from the SNAP ego-Facebook data set.
