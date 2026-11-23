@@ -1,0 +1,7 @@
+# full-length simulation output (written by the scripts in simulation/)
+simulation/output/
+# external dependency and its results (see README)
+simulation/graphon_estimation/GraphonPy/
+simulation/graphon_estimation/facebook_results/
+__pycache__/
+.DS_Store
